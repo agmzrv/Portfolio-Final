@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO - Alexa Gomez Rivera</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Rubik+80s+Fade&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+   
+   <!-- Internal CSS for favorites heading -->
+   <style>
+    .table-spacing {
+        text-decoration: underline;
+        text-underline-offset: 6px;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Alexa Gomez Rivera</div>
+        <nav class="nav-menu">
+            <a href="#about">About</a>
+            <a href="#objectives">Objectives</a>
+            <a href="#background">Background</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="hero-section">
+        <h1>I'm Alexa Gomez Rivera</h1>
+        <p class="bio-text">I am 19 years old, currently working at Chick-fil-A, and studying Computer Programming at Joliet Junior College to earn my Associate degree. My goal is to transfer to a 4-year university to major in Computer Science and build a professional path in tech. After completing university, I plan to work as an engineer at a tech company or gather digital and social media evidence for case investigations.</p>
+        <img src= "IMG_20260930_100717994.jpg" alt="Alexa Gomez Rivera faces the camera with a calm, neutral expression. She has long dark hair and wears a navy sweatshirt with a white Under Armour logo. She is indoors, with a gray wall and ceiling in the background." class="profile-img">
+    </section>
+
+<!-- Skills list -->
+    <section id="skills" class="main-section">
+        <h2 class="pixel-heading">Skills</h2>
+        <ul class="skills-list">
+            <li><strong>Web &amp; Programming:</strong> HTML, CSS, and JavaScript fundamentals</li>
+            <li><strong>Tools &amp; Workflow:</strong> VS Code, Linux terminal, and Git/GitHub</li>
+            <li><strong>Creative &amp; Research:</strong> Storytelling, traditional sketching, and digital investigation</li>
+        </ul>
+    </section>
+
+    <section id="background" class="main-section">
+        <h2 class="pixel-heading">Background</h2>
+        <div class="background-card">
+            <p><strong>Where it all started:</strong> My interest in technology sparked back when I took computer science courses while studying in Mexico. Later on, during High School, I continued exploring code by learning the basics of HTML and CSS, which inspired me to turn this passion into my career path.</p>
+        </div>
+    </section>
+
+    <section id="favorites" class="main-section">
+        <h2 class="pixel-heading">Favorites</h2>
+        <div class="retro-card">
+            <!-- Table headers with scope for accessibility -->
+            <h3>Top 3 Songs</h3>
+            <table class="retro-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Song</th>
+                        <th scope="col">Artist</th>
+                        <th scope="col">Genre / Vibe</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lover, You Should've Come Over</td>
+                        <td>Jeff Buckley</td>
+                        <td>Alternative / Soulful Rock</td>
+                    </tr>
+                    <tr>
+                        <td>Electioneering</td>
+                        <td>Radiohead</td>
+                        <td>90s Alternative Rock</td>
+                    </tr>
+                    <tr>
+                        <td>Married with Children</td>
+                        <td>Oasis</td>
+                        <td>Britpop / Acoustic</td>
+                    </tr>
+                </tbody>
+            </table>
+           
+            <!-- Accessible headers for movies table -->
+            <h3 class="table-spacing">Top 3 Movies</h3>
+            <table class="retro-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Movie</th>
+                        <th scope="col">Genre</th>
+                        <th scope="col">Why I Like It</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Se7en</td>
+                        <td>Psychological Thriller</td>
+                        <td>Dark atmosphere and suspenseful detective story</td>
+                    </tr>
+                    <tr>
+                        <td>Isle of Dogs</td>
+                        <td>Stop-Motion Animation</td>
+                        <td>Unique visual style and creative storytelling</td>
+                    </tr>
+                    <tr>
+                        <td>Spider-Man</td>
+                        <td>Action / Superhero</td>
+                        <td>Classic favorite and iconic hero</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Contact section with Inline CSS -->
+    <section id="contact" class="main-section">
+        <h2>Let's Connect</h2>
+        <p class="contact-text" style="margin-top: 15px;">
+            Reach out via <a href="mailto:agomez13@stu.jjc.edu">Email</a> or
+            <a href="https://github.com/agmzrv" target="_blank" rel="noreferrer">GitHub</a>.
+        </p>
+    </section>
+
+<!-- Footer with CIS 216 link to top and copyright note -->
+<footer>
+    <a href="#about" class="btn-cis216">CIS 216</a>
+    <p style="font-size: 0.9rem; margin-top: 20px;">&copy; 2026 Alexa Gomez Rivera — Built for CIS Final Portfolio</p>
+</footer>
+
+</body>
+</html>
