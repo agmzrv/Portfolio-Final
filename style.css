@@ -108,6 +108,7 @@ p strong {
     font-weight: 700;
 }
 
+/* Accessibility hover and focus states for contact links */
 .contact-text a:hover,
 .contact-text a:focus {
     background-color: #000000;
