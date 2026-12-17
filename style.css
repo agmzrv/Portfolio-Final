@@ -117,7 +117,7 @@ p strong {
     text-decoration: none;
 }
 
-
+/* Equal spacing above and below the profile image */
 .profile-img {
     width: 160px;
     height: 160px;
